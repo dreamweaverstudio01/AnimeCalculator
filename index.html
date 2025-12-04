@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satoru Gojo Anime Calculator | DreamWeaver Studio</title>
+    <meta name="description" content="Official Satoru Gojo anime style calculator. Precise mathematical tool with exclusive design.">
+    
+    <style>
+        /* RESET & VARIABLES */
+        :root {
+            --primary: #581c87; /* Purple similar to Gojo's hollow purple */
+            --secondary: #3b82f6; /* Blue for eyes */
+            --dark: #111827;
+            --light: #f3f4f6;
+            --white: #ffffff;
+            --text-gray: #6b7280;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* UTILITIES */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(88, 28, 135, 0.3);
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            padding: 20px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--dark);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, #111827 0%, #1e1b4b 100%);
+            color: var(--white);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #d1d5db;
+            max-width: 600px;
+            margin: 0 auto 32px auto;
+        }
+
+        /* SCREENSHOTS GRID */
+        .showcase {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.8rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--dark);
+            color: #9ca3af;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-flex">
+            <div class="logo">DreamWeaver<span>Studio</span></div>
+            <a href="https://play.google.com/store/apps/details?id=com.DreamWeaverStudio.AnimeCalculator" target="_blank" class="btn" style="font-size: 0.9rem; padding: 8px 16px;">Download App</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Satoru Gojo Anime Calculator</h1>
+            <p>Get ready to calculate with your favorite anime characters!
+
+With Anime Calculator, your math operations will be more fun than ever!.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.DreamWeaverStudio.AnimeCalculator" target="_blank" class="btn">
+                Available on Google Play
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery / Screenshots -->
+    <section class="showcase">
+        <div class="container">
+            <h2 class="section-title">User Interface</h2>
+            <div class="grid">
+                <!-- Image 1 -->
+                <div class="card">
+                    <img src="https://play-lh.googleusercontent.com/mjy1OVQYNCTlMM6MU9DSoGP4z3sGStOCkKUVs-tVWeuiEg_KWYyPtV22v1yb663wZdA=w526-h296" alt="Gojo Calculator Main Screen" onerror="this.src='https://via.placeholder.com/526x296?text=Screenshot+1'">
+                </div>
+                <!-- Image 2 -->
+                <div class="card">
+                    <img src="https://play-lh.googleusercontent.com/78mP02Ed0YNqlGn1ejtPQF_WJDti8lroYgYv6XiPPHew5UIbT-C-wDKGpwrsODyn36k=w526-h296" alt="Mathematical Functions" onerror="this.src='https://via.placeholder.com/526x296?text=Screenshot+2'">
+                </div>
+                <!-- Image 3 -->
+                <div class="card">
+                    <img src="https://play-lh.googleusercontent.com/DEVPxL2VQ8PKzol87xoWNHHme8H6wPnw5BHY2bf1ai4i1KAH4zbIVB0iPJa-Kn71nwjm=w526-h296" alt="Anime Dark Theme" onerror="this.src='https://via.placeholder.com/526x296?text=Screenshot+3'">
+                </div>
+                <!-- Image 4 -->
+                <div class="card">
+                    <img src="https://play-lh.googleusercontent.com/HZCpf8KM3O0WsLVM0USWLnXpxCzKZhWIJOH8swJcklq0bcS20jN39auBu84jnjmnmEg=w526-h296" alt="Minimalist Design" onerror="this.src='https://via.placeholder.com/526x296?text=Screenshot+4'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> DreamWeaver Studio. All rights reserved.</p>
+            <div style="margin-top: 10px;">
+                <a href="#">Privacy Policy</a> | 
+                <a href="app-ads.txt" style="opacity: 0.7; font-size: 0.8em;">app-ads.txt</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Automatic Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
